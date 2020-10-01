@@ -1,1 +1,1 @@
-Welcome to the Diploma wiki!
+Welcome to the Diploma wiki! 
